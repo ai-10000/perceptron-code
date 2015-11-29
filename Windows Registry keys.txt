@@ -1,0 +1,3 @@
+HKEY_CURRENT_USER\SOFTWARE\JavaSoft\Prefs\perceptron
+HKEY_CURRENT_USER\SOFTWARE\JavaSoft\Prefs\org\monte
+
