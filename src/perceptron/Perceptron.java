@@ -405,6 +405,8 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
         /** Execute the active rendering loop - method go().  */
         Runnable G_run = this::go;
         Main.executor.execute(G_run);
+        // execute automatic mapping changer
+        // Main.executor.execute(preset_changer);
 
     }
     ////////////////////////////////////////////////////////////////
@@ -2701,6 +2703,25 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
     };
 
 
+    // timer for changing presets
+    ActionListener ding;
+    Timer preset_timer;
+    Runnable preset_changer = () -> {
+        Thread.currentThread().setName("Perceptron : preset changer thread");
+        ding = e -> {
+            if (running) {
+                fractal.increment_map(1);
+            }
+        };
+        preset_timer = new Timer(20*1000, ding);
+        preset_timer.setRepeats(true);
+        preset_timer.setCoalesce(true);
+        preset_timer.start();
+    };
+
+
+
+
     /**
      * Adds frame to the currently open Monte Media movie writer.
      */
@@ -3011,7 +3032,8 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
             header[14] = (byte) ((src.getHeight()) & 0xFF);
             header[15] = (byte) ((src.getHeight() >> 8) & 0xFF);
             header[16] = (byte) (alpha ? 32 : 24); // bits per pixel
-            header[17] = (byte) ((alpha ? 8 : 0) | (1 << 4));
+            //header[17] = (byte) ((alpha ? 8 : 0) | (1 << 4));
+            header[17] = (byte) ((alpha ? 8 : 0) | (0 << 4));
             try (RandomAccessFile raf = new RandomAccessFile(file, "rw")) {
                 raf.write(header);
                 raf.write(data);

@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="commons-configuration:commons-configuration:1.10" type="repository">
+    <properties maven-id="commons-configuration:commons-configuration:1.10" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/commons-configuration-1.10.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/commons-lang-2.6.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/commons-logging-1.1.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/lib/commons-configuration-1.10-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/commons-lang-2.6-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/commons-logging-1.1.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

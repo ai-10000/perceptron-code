@@ -57,7 +57,6 @@ public final class ImageCache {
             System.out.println("Cannot read the image folder: \"" + f.toString() + "\"");
             return;
         }
-        f = new File(folder_name);
         images = new ArrayList<>();
         if (f != null && f.listFiles() != null) {
             Arrays.sort(f.listFiles());

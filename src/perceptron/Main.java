@@ -39,12 +39,20 @@ final class Main extends JFrame implements Runnable {
     long memory = Runtime.getRuntime().freeMemory();
 
 
-    public static void main(String[] argv) {
+    public static void main(String[] args) {
 
         Thread.currentThread().setName("Perceptron : initial thread");
 
+        String java_version = System.getProperty("java.version");
+        if (!java_version.contains("1.8"))
+        {
+            System.err.println("Java version = " + java_version);
+            System.err.println("Perceptron requires Java SE version 8.");
+            System.exit(1);
+        }
+
         /** Do not accept any arguments. */
-        if (argv.length > 0) {
+        if (args.length > 0) {
             System.out.println("Consider running without any arguments after the Program Name.");
             return;
         }
@@ -87,12 +95,12 @@ final class Main extends JFrame implements Runnable {
                     || !ip_webcams_file.exists() || !ip_webcams_file.canRead()) {
                 System.err.println("Could not load the resources from the resource folder.");
                 System.err.println("If you are running from the command line, try to be\n in the Perceptron folder.");
-                exit();
+                System.exit(1);
             }
         } catch (Exception e) {
             e.printStackTrace();
             System.err.println("Could not check the resources in the resource folder.");
-            exit();
+            System.exit(1);
         }
 
         /**
