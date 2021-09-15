@@ -2,7 +2,7 @@
   <library name="javax.media:jmf:Latest" type="repository">
     <properties maven-id="javax.media:jmf:LATEST" />
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/lib/jmf-2.1.1b.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/jmf-2.1.1e.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />

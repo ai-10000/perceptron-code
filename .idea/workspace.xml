@@ -7,109 +7,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="aebcbe38-67a8-4ead-af36-b534fac88ead" name="Default" comment="">
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/libraries/commons_configuration_commons_configuration_1_10.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/Perceptron 3/.idea/encodings.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/Perceptron 3/.idea/misc.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/Perceptron 3/.idea/modules.xml" />
-      <change type="NEW" beforePath="" afterPath="$PROJECT_DIR$/Perceptron 3/Perceptron 3.iml" />
-      <change type="DELETED" beforePath="$PROJECT_DIR$/.idea/libraries/commons_configuration_commons_configuration_Latest.xml" afterPath="" />
-      <change type="DELETED" beforePath="$PROJECT_DIR$/COPYING - LICENCE AND COPYRIGHT - GPL v3.rtf" afterPath="" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/image/ImageCache.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/image/ImageCache.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/math/complex.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/math/complex.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/AbstractCodec.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/AbstractCodec.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/AudioFormatKeys.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/AudioFormatKeys.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMReader.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMReader.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/AmigaVideoFormatKeys.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/AmigaVideoFormatKeys.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/gui/ImagePanel.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/gui/ImagePanel.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/image/Images.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/image/Images.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/io/ImageInputStreamAdapter.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/io/ImageInputStreamAdapter.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/math/ExtendedReal.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/math/ExtendedReal.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/math/Rational.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/math/Rational.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/mp3/MP3ElementaryInputStream.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/mp3/MP3ElementaryInputStream.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/seq/SEQReader.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/seq/SEQReader.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/tiff/TIFFNode$PreorderIterator.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/tiff/TIFFNode$PreorderIterator.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/moviemaker/MovieMakerMain.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/moviemaker/MovieMakerMain.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/screenrecorder/ScreenRecorder.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/screenrecorder/ScreenRecorder.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/screenrecorder/ScreenRecorderCompactMain.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/screenrecorder/ScreenRecorderCompactMain.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/screenrecorder/ScreenRecorderMain.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/screenrecorder/ScreenRecorderMain.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ImageFilter.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ImageFilter.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Image_opener$ThumbnailIconLoader.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Image_opener$ThumbnailIconLoader.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Image_opener.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Image_opener.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Main.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Main.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$2.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$2.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$3.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$3.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$1.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$1.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$10.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$10.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$11.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$11.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$12.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$12.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$13.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$13.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$14.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$14.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$15.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$15.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$16.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$16.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$17.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$17.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$18.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$18.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$19.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$19.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$2.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$2.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$20.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$20.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$21.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$21.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$22.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$22.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$23.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$23.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$24.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$24.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$25.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$25.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$26.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$26.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$27.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$27.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$28.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$28.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$29.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$29.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$3.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$3.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$30.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$30.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$31.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$31.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$32.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$32.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$33.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$33.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$4.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$4.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$5.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$5.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$6.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$6.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$7.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$7.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$8.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$8.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$9.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$9.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$extNameFilter.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$extNameFilter.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$shortName.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$shortName.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$tga.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$tga.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Preset.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Preset.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rendered3D/Object3D$Image3D.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rendered3D/Object3D$Image3D.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rendered3D/Object3D.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rendered3D/Object3D.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$1.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$1.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$2.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$2.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$3.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$3.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$4.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$4.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$5.class" afterPath="$PROJECT_DIR$/out/production/Perceptron/rtf_editor/WordProcessor$5.class" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/perceptron.jar" afterPath="$PROJECT_DIR$/perceptron.jar" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/artifacts/perceptron_jar.xml" afterPath="$PROJECT_DIR$/.idea/artifacts/perceptron_jar.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/libraries/com_nativelibs4java_bridj_Latest.xml" afterPath="$PROJECT_DIR$/.idea/libraries/com_nativelibs4java_bridj_Latest.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/libraries/javax_media_jmf_Latest.xml" afterPath="$PROJECT_DIR$/.idea/libraries/javax_media_jmf_Latest.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/misc.xml" afterPath="$PROJECT_DIR$/.idea/misc.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Perceptron.iml" afterPath="$PROJECT_DIR$/Perceptron.iml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/nbproject/build-impl.xml" afterPath="$PROJECT_DIR$/nbproject/build-impl.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/nbproject/build-native.xml" afterPath="$PROJECT_DIR$/nbproject/build-native.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/nbproject/genfiles.properties" afterPath="$PROJECT_DIR$/nbproject/genfiles.properties" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/perceptron.preferences.junke" afterPath="$PROJECT_DIR$/perceptron.preferences.junke" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/perceptron.properties" afterPath="$PROJECT_DIR$/perceptron.properties" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/perceptron.xml" afterPath="$PROJECT_DIR$/perceptron.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/image/ImageCache.java" afterPath="$PROJECT_DIR$/src/image/ImageCache.java" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/perceptron/Main.java" afterPath="$PROJECT_DIR$/src/perceptron/Main.java" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/src/perceptron/Perceptron.java" afterPath="$PROJECT_DIR$/src/perceptron/Perceptron.java" />
-      <change type="MOVED" beforePath="$PROJECT_DIR$/.idea/libraries/javax_media_jai_com_springsource_javax_media_jai_core_1_1_3.xml" afterPath="$PROJECT_DIR$/.idea/libraries/com_springsource_javax_media_jai_codec_1_1_3.xml" />
+      <change afterPath="$PROJECT_DIR$/.idea/runConfigurations.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/commons-codec-1.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/commons-lang-2.6-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/commons-logging-1.1.1-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/commons-logging-1.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/dx-1.7-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/httpclient-4.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/httpcore-4.4.6.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/httpmime-4.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/webcam-capture-0.3.12.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/webcam-capture-driver-ipcam-0.3.12.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ant.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ant.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_nativelibs4java_bridj_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_nativelibs4java_bridj_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/javax_media_jmf_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/javax_media_jmf_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Perceptron 3/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Perceptron 3/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Perceptron 3/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Perceptron 3/Perceptron 3.iml" beforeDir="false" />
     </list>
-    <ignored path="Perceptron.iws" />
-    <ignored path=".idea/workspace.xml" />
-    <ignored path="$PROJECT_DIR$/out/" />
-    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
-    <option name="TRACKING_ENABLED" value="true" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -172,50 +92,6 @@
     <favorites_list name="Perceptron">
       <favorite_root url="file://$PROJECT_DIR$/src/BridJLib.java" type="psiFile" klass="com.intellij.ide.projectView.impl.nodes.PsiFileNode" />
     </favorites_list>
-  </component>
-  <component name="FileEditorManager">
-    <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file leaf-file-name="Perceptron.java" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/src/perceptron/Perceptron.java">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="378">
-              <caret line="365" column="14" lean-forward="false" selection-start-line="365" selection-start-column="14" selection-end-line="365" selection-end-column="14" />
-              <folding />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="Main.java" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/src/perceptron/Main.java">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="316">
-              <caret line="53" column="29" lean-forward="false" selection-start-line="53" selection-start-column="29" selection-end-line="53" selection-end-column="29" />
-              <folding />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="PropertiesConfiguration.java" pinned="false" current-in-tab="false">
-        <entry file="jar://$PROJECT_DIR$/lib/commons-configuration-1.10-sources.jar!/org/apache/commons/configuration/PropertiesConfiguration.java">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="133">
-              <caret line="264" column="11" lean-forward="false" selection-start-line="264" selection-start-column="11" selection-end-line="264" selection-end-column="11" />
-              <folding />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="Settings.txt" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/resource/Settings.txt">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="393">
-              <caret line="288" column="30" lean-forward="false" selection-start-line="288" selection-start-column="30" selection-end-line="288" selection-end-column="30" />
-              <folding />
-            </state>
-          </provider>
-        </entry>
-      </file>
-    </leaf>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -316,6 +192,7 @@
     <option name="width" value="1439" />
     <option name="height" value="940" />
   </component>
+  <component name="ProjectId" id="1yB7HIfN30pYJOmnajTlXgL3NYk" />
   <component name="ProjectInspectionProfilesVisibleTreeState">
     <entry key="Project Default">
       <profile-state>
@@ -420,44 +297,47 @@
       <pane id="AndroidView" />
     </panes>
   </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
   <component name="PropertiesComponent">
-    <property name="GoToFile.includeJavaFiles" value="false" />
-    <property name="project.structure.last.edited" value="Libraries" />
-    <property name="project.structure.proportion" value="0.15" />
-    <property name="options.splitter.main.proportions" value="0.3" />
-    <property name="MemberChooser.sorted" value="false" />
-    <property name="recentsLimit" value="5" />
-    <property name="options.lastSelected" value="editor.preferences.import" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/lib" />
-    <property name="project.structure.side.proportion" value="0.3904762" />
-    <property name="MemberChooser.copyJavadoc" value="false" />
-    <property name="GoToClass.toSaveIncludeLibraries" value="false" />
-    <property name="MemberChooser.showClasses" value="true" />
-    <property name="GoToClass.includeLibraries" value="false" />
-    <property name="last.edited.regexp" value="" />
-    <property name="dynamic.classpath" value="false" />
-    <property name="options.searchVisible" value="true" />
-    <property name="options.splitter.details.proportions" value="0.2" />
-    <property name="restartRequiresConfirmation" value="true" />
-    <property name="OverrideImplement.combined" value="true" />
-    <property name="OverrideImplement.overriding.sorted" value="false" />
-    <property name="LayoutCode.rearrangeEntriesJava" value="false" />
-    <property name="SearchEverywhereHistory" value="//&#10;myprefs" />
-    <property name="GenerateAntBuildDialog.generateSingleFile" value="true" />
-    <property name="GenerateAntBuildDialog.enableUiFormCompile" value="true" />
-    <property name="GenerateAntBuildDialog.forceTargetJdk" value="true" />
-    <property name="GenerateAntBuildDialog.outputFileNameProperty" value="perceptron" />
-    <property name="Repository.Attach.JavaDocs" value="false" />
-    <property name="Repository.Attach.Sources" value="true" />
-    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="ChangesTree.GroupingKeys" value="directory&#10;module" />
     <property name="DefaultHtmlFileTemplate" value="Xhtml" />
     <property name="Downloaded.Files.Path.Enabled" value="true" />
-    <property name="LayoutCode.rearrangeEntriesXML" value="true" />
-    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
-    <property name="ChangesBrowser.SHOW_FLATTEN" value="false" />
-    <property name="aspect.path.notification.shown" value="true" />
-    <property name="findjar.last.used.dir" value="$PROJECT_DIR$/lib" />
     <property name="GenerateAntBuildDialog.backupFiles" value="true" />
+    <property name="GenerateAntBuildDialog.enableUiFormCompile" value="true" />
+    <property name="GenerateAntBuildDialog.forceTargetJdk" value="true" />
+    <property name="GenerateAntBuildDialog.generateSingleFile" value="true" />
+    <property name="GenerateAntBuildDialog.outputFileNameProperty" value="perceptron" />
+    <property name="GoToClass.includeLibraries" value="false" />
+    <property name="GoToClass.toSaveIncludeLibraries" value="false" />
+    <property name="GoToFile.includeJavaFiles" value="false" />
+    <property name="LayoutCode.rearrangeEntriesJava" value="false" />
+    <property name="LayoutCode.rearrangeEntriesXML" value="true" />
+    <property name="MemberChooser.copyJavadoc" value="false" />
+    <property name="MemberChooser.showClasses" value="true" />
+    <property name="MemberChooser.sorted" value="false" />
+    <property name="OverrideImplement.combined" value="true" />
+    <property name="OverrideImplement.overriding.sorted" value="false" />
+    <property name="Repository.Attach.JavaDocs" value="false" />
+    <property name="Repository.Attach.Sources" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="SearchEverywhereHistory" value="//&#10;myprefs" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="dynamic.classpath" value="false" />
+    <property name="findjar.last.used.dir" value="$PROJECT_DIR$/lib" />
+    <property name="last.edited.regexp" value="" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="options.lastSelected" value="editor.preferences.import" />
+    <property name="options.searchVisible" value="true" />
+    <property name="options.splitter.details.proportions" value="0.2" />
+    <property name="options.splitter.main.proportions" value="0.3" />
+    <property name="project.structure.last.edited" value="Project" />
+    <property name="project.structure.proportion" value="0.15" />
+    <property name="project.structure.side.proportion" value="0.3904762" />
+    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
   </component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
@@ -472,196 +352,7 @@
       <recent name="$PROJECT_DIR$/resource" />
     </key>
   </component>
-  <component name="RunDashboard">
-    <option name="ruleStates">
-      <list>
-        <RuleState>
-          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
-        </RuleState>
-        <RuleState>
-          <option name="name" value="StatusDashboardGroupingRule" />
-        </RuleState>
-      </list>
-    </option>
-  </component>
   <component name="RunManager" selected="Application.perceptron">
-    <configuration name="BridJLib" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="MAIN_CLASS_NAME" value="BridJLib" />
-      <option name="VM_PARAMETERS" value="" />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" value="" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="Perceptron" />
-      <envs />
-    </configuration>
-    <configuration name="JavaCLTutorial1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea">
-        <pattern>
-          <option name="PATTERN" value="$.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="MAIN_CLASS_NAME" value="..JavaCLTutorial1" />
-      <option name="VM_PARAMETERS" value="" />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="Perceptron" />
-      <envs />
-    </configuration>
-    <configuration name="MandelbrotDemo (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea">
-        <pattern>
-          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.mandelbrot.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.mandelbrot.MandelbrotDemo" />
-      <option name="VM_PARAMETERS" value="" />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="Perceptron" />
-      <envs />
-    </configuration>
-    <configuration name="SobelFilterDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea">
-        <pattern>
-          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.sobelfilter.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.sobelfilter.SobelFilterDemo" />
-      <option name="VM_PARAMETERS" value="" />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="Perceptron" />
-      <envs />
-    </configuration>
-    <configuration name="VectorAdd" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea">
-        <pattern>
-          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.vectoradd.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.vectoradd.VectorAdd" />
-      <option name="VM_PARAMETERS" value="" />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="Perceptron" />
-      <envs />
-    </configuration>
-    <configuration default="true" type="Applet" factoryName="Applet">
-      <module />
-      <option name="HTML_USED" value="false" />
-      <option name="WIDTH" value="400" />
-      <option name="HEIGHT" value="300" />
-      <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-    </configuration>
-    <configuration default="true" type="Application" factoryName="Application">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
-      <option name="VM_PARAMETERS" value="" />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" value="" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="" />
-      <envs />
-    </configuration>
-    <configuration default="true" type="JarApplication" factoryName="JAR Application">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="JAR_PATH" value="$PROJECT_DIR$/lib/bridj-0.7-20140918.jar" />
-      <envs />
-    </configuration>
-    <configuration default="true" type="JUnit" factoryName="JUnit">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <module name="" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="PACKAGE_NAME" />
-      <option name="MAIN_CLASS_NAME" />
-      <option name="METHOD_NAME" />
-      <option name="TEST_OBJECT" value="class" />
-      <option name="VM_PARAMETERS" value="-ea" />
-      <option name="PARAMETERS" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <option name="TEST_SEARCH_SCOPE">
-        <value defaultName="moduleWithDependencies" />
-      </option>
-      <envs />
-      <patterns />
-    </configuration>
-    <configuration default="true" type="#org.jetbrains.idea.devkit.run.PluginConfigurationType" factoryName="Plugin">
-      <module name="" />
-      <option name="VM_PARAMETERS" value="-Xmx512m -Xms256m -XX:MaxPermSize=250m" />
-      <option name="PROGRAM_PARAMETERS" />
-      <predefined_log_file id="idea.log" enabled="true" />
-    </configuration>
-    <configuration default="true" type="Remote" factoryName="Remote">
-      <option name="USE_SOCKET_TRANSPORT" value="true" />
-      <option name="SERVER_MODE" value="false" />
-      <option name="SHMEM_ADDRESS" value="javadebug" />
-      <option name="HOST" value="localhost" />
-      <option name="PORT" value="5005" />
-    </configuration>
-    <configuration default="true" type="TestNG" factoryName="TestNG">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <module name="" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="SUITE_NAME" />
-      <option name="PACKAGE_NAME" />
-      <option name="MAIN_CLASS_NAME" />
-      <option name="METHOD_NAME" />
-      <option name="GROUP_NAME" />
-      <option name="TEST_OBJECT" value="CLASS" />
-      <option name="VM_PARAMETERS" value="-ea" />
-      <option name="PARAMETERS" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="OUTPUT_DIRECTORY" />
-      <option name="ANNOTATION_TYPE" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <option name="TEST_SEARCH_SCOPE">
-        <value defaultName="moduleWithDependencies" />
-      </option>
-      <option name="USE_DEFAULT_REPORTERS" value="false" />
-      <option name="PROPERTIES_FILE" />
-      <envs />
-      <properties />
-      <listeners />
-    </configuration>
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android Application">
       <module name="" />
       <option name="DEPLOY" value="true" />
@@ -719,6 +410,14 @@
         <option name="Android.Gradle.BeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration default="true" type="Applet" factoryName="Applet">
+      <module />
+      <option name="HTML_USED" value="false" />
+      <option name="WIDTH" value="400" />
+      <option name="HEIGHT" value="300" />
+      <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+    </configuration>
     <configuration default="true" type="BatchConfigurationType" factoryName="Batch">
       <option name="INTERPRETER_OPTIONS" value="" />
       <option name="WORKING_DIRECTORY" value="" />
@@ -729,80 +428,86 @@
       <option name="PARAMETERS" value="" />
       <method />
     </configuration>
-    <configuration default="true" type="GradleRunConfiguration" factoryName="Gradle">
-      <ExternalSystemSettings>
-        <option name="executionName" />
-        <option name="externalProjectPath" />
-        <option name="externalSystemIdString" value="GRADLE" />
-        <option name="scriptParameters" />
-        <option name="taskDescriptions">
-          <list />
-        </option>
-        <option name="taskNames">
-          <list />
-        </option>
-        <option name="vmOptions" />
-      </ExternalSystemSettings>
-      <method />
-    </configuration>
-    <configuration default="true" type="Java Scratch" factoryName="Java Scratch">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="SCRATCH_FILE_ID" value="0" />
-      <option name="MAIN_CLASS_NAME" />
-      <option name="VM_PARAMETERS" />
-      <option name="PROGRAM_PARAMETERS" />
-      <option name="WORKING_DIRECTORY" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="" />
-      <envs />
-      <method />
-    </configuration>
-    <configuration default="true" type="JetRunConfigurationType" factoryName="Kotlin">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="MAIN_CLASS_NAME" />
-      <option name="VM_PARAMETERS" />
-      <option name="PROGRAM_PARAMETERS" />
-      <option name="WORKING_DIRECTORY" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" />
-      <option name="PASS_PARENT_ENVS" value="true" />
-      <module name="Perceptron" />
-      <envs />
-      <method />
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType" factoryName="Kotlin script">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="filePath" />
-      <option name="vmParameters" />
-      <option name="alternativeJrePath" />
-      <option name="programParameters" />
-      <option name="passParentEnvs" value="true" />
-      <option name="workingDirectory" />
-      <option name="isAlternativeJrePathEnabled" value="false" />
-      <envs />
-      <method />
-    </configuration>
     <configuration name="&lt;template&gt;" type="WebApp" default="true" selected="false">
       <Host>localhost</Host>
       <Port>5050</Port>
     </configuration>
-    <configuration name="perceptron" type="Application" factoryName="Application">
-      <extension name="coverage" enabled="false" merge="false" sample_coverage="true" runner="idea" />
-      <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
-      <option name="VM_PARAMETERS" value="-d64 -server " />
-      <option name="PROGRAM_PARAMETERS" value="" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
-      <option name="ALTERNATIVE_JRE_PATH" value="" />
-      <option name="ENABLE_SWING_INSPECTOR" value="false" />
-      <option name="ENV_VARIABLES" />
-      <option name="PASS_PARENT_ENVS" value="true" />
+    <configuration name="BridJLib" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="BridJLib" />
       <module name="Perceptron" />
-      <envs />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JavaCLTutorial1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="..JavaCLTutorial1" />
+      <module name="Perceptron" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="$.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MandelbrotDemo (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.mandelbrot.MandelbrotDemo" />
+      <module name="Perceptron" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.mandelbrot.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SobelFilterDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.sobelfilter.SobelFilterDemo" />
+      <module name="Perceptron" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.sobelfilter.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VectorAdd" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.vectoradd.VectorAdd" />
+      <module name="Perceptron" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.vectoradd.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="perceptron" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
+      <module name="Perceptron" />
+      <option name="VM_PARAMETERS" value="-d64 -server " />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
       <RunnerSettings RunnerId="Debug">
         <option name="DEBUG_PORT" value="" />
         <option name="TRANSPORT" value="0" />
@@ -811,28 +516,70 @@
       <RunnerSettings RunnerId="Run" />
       <ConfigurationWrapper RunnerId="Debug" />
       <ConfigurationWrapper RunnerId="Run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
-    <list size="6">
-      <item index="0" class="java.lang.String" itemvalue="Application.perceptron" />
-      <item index="1" class="java.lang.String" itemvalue="Application.MandelbrotDemo (1)" />
-      <item index="2" class="java.lang.String" itemvalue="Application.VectorAdd" />
-      <item index="3" class="java.lang.String" itemvalue="Application.JavaCLTutorial1" />
-      <item index="4" class="java.lang.String" itemvalue="Application.BridJLib" />
-      <item index="5" class="java.lang.String" itemvalue="Application.SobelFilterDemo" />
+    <configuration default="true" type="JUnit" factoryName="JUnit">
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JarApplication">
+      <option name="JAR_PATH" value="$PROJECT_DIR$/lib/bridj-0.7-20140918.jar" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="TestNG">
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="#org.jetbrains.idea.devkit.run.PluginConfigurationType">
+      <module name="" />
+      <option name="VM_PARAMETERS" value="-Xmx512m -Xms256m -XX:MaxPermSize=250m" />
+      <option name="PROGRAM_PARAMETERS" />
+      <predefined_log_file enabled="true" id="idea.log" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.perceptron" />
+      <item itemvalue="Application.MandelbrotDemo (1)" />
+      <item itemvalue="Application.VectorAdd" />
+      <item itemvalue="Application.JavaCLTutorial1" />
+      <item itemvalue="Application.BridJLib" />
+      <item itemvalue="Application.SobelFilterDemo" />
     </list>
     <recent_temporary>
-      <list size="5">
-        <item index="0" class="java.lang.String" itemvalue="Application.SobelFilterDemo" />
-        <item index="1" class="java.lang.String" itemvalue="Application.BridJLib" />
-        <item index="2" class="java.lang.String" itemvalue="Application.JavaCLTutorial1" />
-        <item index="3" class="java.lang.String" itemvalue="Application.VectorAdd" />
-        <item index="4" class="java.lang.String" itemvalue="Application.MandelbrotDemo (1)" />
+      <list>
+        <item itemvalue="Application.SobelFilterDemo" />
+        <item itemvalue="Application.BridJLib" />
+        <item itemvalue="Application.JavaCLTutorial1" />
+        <item itemvalue="Application.VectorAdd" />
+        <item itemvalue="Application.MandelbrotDemo (1)" />
       </list>
     </recent_temporary>
   </component>
-  <component name="ShelveChangesManager" show_recycled="false">
-    <option name="remove_strategy" value="false" />
-  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="project-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration" myUseAcceleration="nothing">
     <configuration>$USER_HOME$/.subversion</configuration>
   </component>
@@ -1273,9 +1020,6 @@
       <collection />
     </option>
   </component>
-  <component name="VcsContentAnnotationSettings">
-    <option name="myLimit" value="2678400000" />
-  </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
@@ -1306,15 +1050,6 @@
     <MESSAGE value="v1.6" />
     <option name="LAST_COMMIT_MESSAGE" value="v1.6" />
   </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints-dialog>
-        <breakpoints-dialog />
-      </breakpoints-dialog>
-      <option name="time" value="5" />
-    </breakpoint-manager>
-    <watches-manager />
-  </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <PATH>
       <PATH_ELEMENT>
@@ -1326,10 +1061,6 @@
         <option name="myItemType" value="com.intellij.ide.projectView.impl.nodes.PsiDirectoryNode" />
       </PATH_ELEMENT>
     </PATH>
-  </component>
-  <component name="antWorkspaceConfiguration">
-    <option name="IS_AUTOSCROLL_TO_SOURCE" value="false" />
-    <option name="FILTER_TARGETS" value="false" />
   </component>
   <component name="editorHistoryManager">
     <entry file="file://$PROJECT_DIR$/src/perceptron/Perceptron.java">

@@ -2,12 +2,12 @@
   <library name="com.nativelibs4java:bridj:Latest" type="repository">
     <properties maven-id="com.nativelibs4java:bridj:LATEST" />
     <CLASSES>
-      <root url="jar://$PROJECT_DIR$/lib/bridj-0.7.1-SNAPSHOT.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/bridj-0.7.0.jar!/" />
       <root url="jar://$PROJECT_DIR$/lib/dx-1.7.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES>
-      <root url="jar://$PROJECT_DIR$/lib/bridj-0.7.1-SNAPSHOT-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/bridj-0.7.0-sources.jar!/" />
       <root url="jar://$PROJECT_DIR$/lib/dx-1.7-sources.jar!/" />
     </SOURCES>
   </library>
