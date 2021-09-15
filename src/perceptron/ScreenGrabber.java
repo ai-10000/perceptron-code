@@ -14,7 +14,7 @@ package perceptron;
 
 import com.sun.awt.AWTUtilities;
 import org.apache.commons.configuration.ConfigurationException;
-
+import static java.awt.GraphicsDevice.WindowTranslucency.*;
 import javax.swing.*;
 import javax.swing.border.Border;
 import java.awt.*;
@@ -24,6 +24,7 @@ import java.awt.event.MouseMotionListener;
 
 import static java.lang.Math.max;
 import static java.lang.Math.min;
+import static java.lang.Thread.sleep;
 
 /**
  * ScreenGrabber.
@@ -41,6 +42,28 @@ public class ScreenGrabber extends javax.swing.JFrame {
     private javax.swing.JButton closeButton;
     private javax.swing.JLabel infoLabel;
     private javax.swing.JPanel infoPanel;
+
+
+    boolean isTranslucencySafe() {
+        // Determine what the default GraphicsDevice can support.
+        GraphicsEnvironment ge = GraphicsEnvironment.getLocalGraphicsEnvironment();
+        GraphicsDevice gd = ge.getDefaultScreenDevice();
+
+        boolean isUniformTranslucencySupported  = gd.isWindowTranslucencySupported(TRANSLUCENT);
+        boolean isPerPixelTranslucencySupported = gd.isWindowTranslucencySupported(PERPIXEL_TRANSLUCENT);
+        boolean isShapedWindowSupported         = gd.isWindowTranslucencySupported(PERPIXEL_TRANSPARENT);
+        boolean isTranslucent = true;
+
+        System.out.println("isUniformTranslucencySupported = " + isUniformTranslucencySupported);
+        System.out.println("isPerPixelTranslucencySupported = " + isPerPixelTranslucencySupported);
+        System.out.println("isShapedWindowSupported = " + isShapedWindowSupported);
+
+        isTranslucent = isUniformTranslucencySupported && isPerPixelTranslucencySupported && isShapedWindowSupported;
+
+        return isTranslucent;
+
+    }
+
 
 
     /**
@@ -61,12 +84,8 @@ public class ScreenGrabber extends javax.swing.JFrame {
         setName("grabber");
         setIconImage(percept.icon.getImage());
 
-        setBackground(backgroundColor); // windows transparency set here
         JContentPane cp = new JContentPane();
         setContentPane(cp);
-        getRootPane().setOpaque(true);
-        cp.setOpaque(false);
-        AWTUtilities.setWindowOpaque(this, false);
 
         initComponents();
 
@@ -76,10 +95,27 @@ public class ScreenGrabber extends javax.swing.JFrame {
         cp.addMouseListener(handler);
         cp.addMouseMotionListener(handler);
 
-        infoLabel.setOpaque(false);
-        infoPanel.setBorder(new EraseBorder(new Insets(8, 10, 8, 10)));
-        infoLabel.setForeground(new Color(0xFFFFFF));
-        closeButton.setOpaque(false);
+        if (isTranslucencySafe()) {
+            setBackground(backgroundColor); // windows transparency set here
+            getRootPane().setOpaque(true);
+            cp.setOpaque(false);
+            AWTUtilities.setWindowOpaque(this, false);
+
+            infoLabel.setOpaque(false);
+            infoPanel.setBorder(new EraseBorder(new Insets(8, 10, 8, 10)));
+            infoLabel.setForeground(new Color(0xFFFFFF));
+            closeButton.setOpaque(false);
+        } else {
+            setBackground(new Color(255, 255, 255, 255)); // windows transparency set here
+            getRootPane().setOpaque(true);
+            cp.setOpaque(true);
+            AWTUtilities.setWindowOpaque(this, true);
+
+            infoLabel.setOpaque(true);
+            infoPanel.setBorder(new EraseBorder(new Insets(8, 10, 8, 10)));
+            infoLabel.setForeground(new Color(0x000000));
+            closeButton.setOpaque(true);
+        }
 
         // default size is perceptron's screen size (size of drawing canvas within the Perceptron JFrame)
         //setSize(perceptron.screen_width, perceptron.screen_height);
@@ -151,7 +187,12 @@ public class ScreenGrabber extends javax.swing.JFrame {
             }
         }
         setVisible(false);
-        percept.grab_screen(percept.grabber_rectangle);
+        try {
+            sleep(500);
+            percept.grab_screen(percept.grabber_rectangle);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
     }
 
 
@@ -170,7 +211,7 @@ public class ScreenGrabber extends javax.swing.JFrame {
             g.drawRect(3, 3, w - 7, h - 7);
 
             g.setColor(Color.WHITE);
-            float dash_phase = (System.nanoTime() % 1000000000) / 10000000;
+            float dash_phase = (System.nanoTime() % 1000000000) / 10000000f;
             BasicStroke s = new BasicStroke(3, BasicStroke.CAP_BUTT, BasicStroke.JOIN_BEVEL, 1f, new float[]{5f, 5f}, dash_phase);
             g.setStroke(s);
             g.drawRect(2, 2, w - 5, h - 5);

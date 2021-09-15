@@ -59,13 +59,13 @@ import static org.monte.media.VideoFormatKeys.FrameRateKey;
  *
  * @author Michael Everett Rule (mrule7404@gmail.com)
  * @author Predrag Bokšić (junkerade@gmail.com)
- *         <p/>
- *         <p/>Perceptron is a video feedback engine with a variety of extraordinary graphical effects.
- *         It evolves colored geometric patterns and visual images into the realm of infinite details
- *         and deepens the thought.</p>
- *         <p/>
- *         <p> Please visit the project Perceptron home page...</p>
- *         <p><a href="http://perceptron.sourceforge.net/">perceptron.sourceforge.net</a></p>
+ * <p/>
+ * <p/>Perceptron is a video feedback engine with a variety of extraordinary graphical effects.
+ * It evolves colored geometric patterns and visual images into the realm of infinite details
+ * and deepens the thought.</p>
+ * <p/>
+ * <p> Please visit the project Perceptron home page...</p>
+ * <p><a href="http://perceptron.sourceforge.net/">perceptron.sourceforge.net</a></p>
  */
 
 public final class Perceptron extends JFrame implements ComponentListener, ItemListener {
@@ -329,7 +329,7 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
     int webcam_grabber_count;
     boolean cam_works = false;
     public boolean webcam_support = true; // tweak support in the settings file
-
+    public boolean ip_cam_switch = false;
     //// DISABLED - experimental   ///////////////////////////////
     // cellular automaton experiment
     int automata;
@@ -405,8 +405,6 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
         /** Execute the active rendering loop - method go().  */
         Runnable G_run = this::go;
         Main.executor.execute(G_run);
-        // execute automatic mapping changer
-        // Main.executor.execute(preset_changer);
 
     }
     ////////////////////////////////////////////////////////////////
@@ -711,7 +709,9 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
                                             !var.equals("help_font_alpha") &&
                                             !var.equals("min_tree_depth") &&
                                             !var.equals("max_tree_depth") &&
-                                            !var.equals("webcam_support")) {
+                                            !var.equals("webcam_support") &&
+                                            !var.equals("ip_cam_switch"))
+                                    {
                                         System.err.println("Settings.txt is trying load forbidden variable: " + var);
                                         System.err.println("Check settings.");
                                         Main.exit();
@@ -1235,7 +1235,7 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
         // infinite execution loop
         while (infinity) {
             if (running //&& !save_animation_menu_running
-                    ) {
+            ) {
                 try {
                     start_time = System.currentTimeMillis();
                     /*
@@ -1571,13 +1571,13 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
             System.out.println("ACTIVATED ANIMATION");
         }
         */
-            animation_menu_ran_once = !animation_menu_ran_once;
+        animation_menu_ran_once = !animation_menu_ran_once;
 
-            if (sw != null) {
-                sw.jtb_animate.setSelected(animation_menu_ran_once);
-            } else {
-                init_movie_writer(animation_menu_ran_once);
-            }
+        if (sw != null) {
+            sw.jtb_animate.setSelected(animation_menu_ran_once);
+        } else {
+            init_movie_writer(animation_menu_ran_once);
+        }
 
     }
 
@@ -2683,7 +2683,6 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
     }
 
 
-
     // on every tick of the timer, do the tick
     ActionListener tick;
     // use timer to add a frame to the movie every 40 milliseconds = 1000/40 = 25 fps or 20 ms -> 50 fps
@@ -2701,25 +2700,6 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
         clock_timer.setCoalesce(true);
         clock_timer.start();
     };
-
-
-    // timer for changing presets
-    ActionListener ding;
-    Timer preset_timer;
-    Runnable preset_changer = () -> {
-        Thread.currentThread().setName("Perceptron : preset changer thread");
-        ding = e -> {
-            if (running) {
-                fractal.increment_map(1);
-            }
-        };
-        preset_timer = new Timer(20*1000, ding);
-        preset_timer.setRepeats(true);
-        preset_timer.setCoalesce(true);
-        preset_timer.start();
-    };
-
-
 
 
     /**
@@ -2804,23 +2784,15 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
      */
     void webcam() {
         try {
-            Webcam.setDriver(new WebcamCompositeDriver(
-                    new WebcamDefaultDriver(),
-                    new IpCamDriver(new IpCamStorage("resource/cameras.xml")) // read IP webcams from file
-            ));
-            /*
-            // PULL = static JPEG (client pull image from the server)
-            // PUSH = MJPEG (Motion JPEG, server push image to client)
-            try {
-                String name = "Test #255";
-                String url = "http://ce3014.myfoscam.org:20054/videostream.cgi";
-                IpCamMode mode = IpCamMode.PUSH;
-                IpCamAuth auth = new IpCamAuth("user", "user");
-                IpCamDeviceRegistry.register(name, url, mode, auth);
-            } catch (MalformedURLException e) {
-                e.printStackTrace();
+            if (ip_cam_switch) {
+                Webcam.setDriver(new WebcamCompositeDriver(
+                        new WebcamDefaultDriver(),
+                        // resource/cameras.xml can block the execution if it has no IP cameras defined.
+                        new IpCamDriver(new IpCamStorage("resource/cameras.xml")) // read IP webcams from file
+                ));
+            } else {
+                Webcam.setDriver(new WebcamDefaultDriver());
             }
-            */
             webcams = Webcam.getWebcams(60, TimeUnit.SECONDS);
             if (webcams != null) {
                 webcam = webcams.get(0);
@@ -2830,8 +2802,7 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
                     }
                     // size of webcam raw image and the buffered image that will be filled with that data
                     Dimension[] webcamViewSizes = webcam.getViewSizes();
-                    for (int i = 0; i < webcam.getViewSizes().length; i++ )
-                    {
+                    for (int i = 0; i < webcam.getViewSizes().length; i++) {
                         System.out.println("webcam 0 resolutions: " + webcamViewSizes[i]);
                     }
                     System.out.println("setting the highest webcam 0 resolution: " + webcamViewSizes[webcam.getViewSizes().length - 1]);
@@ -2923,9 +2894,9 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
      * Read and write TGA image files. Used for recording animation as a series of frames.tga.
      *
      * @author Riven
-     *         http://riven8192.blogspot.com/2010/02/image-readwrite-tga.html
-     *         <p>
-     *         Used with permission.
+     * http://riven8192.blogspot.com/2010/02/image-readwrite-tga.html
+     * <p>
+     * Used with permission.
      */
     static class tga {
 
@@ -3032,18 +3003,17 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
             header[14] = (byte) ((src.getHeight()) & 0xFF);
             header[15] = (byte) ((src.getHeight() >> 8) & 0xFF);
             header[16] = (byte) (alpha ? 32 : 24); // bits per pixel
-            //header[17] = (byte) ((alpha ? 8 : 0) | (1 << 4));
-            header[17] = (byte) ((alpha ? 8 : 0) | (0 << 4));
+            header[17] = (byte) ((alpha ? 8 : 0) | (1 << 4));
             try (RandomAccessFile raf = new RandomAccessFile(file, "rw")) {
                 raf.write(header);
                 raf.write(data);
                 raf.setLength(raf.getFilePointer());
             }
         }
-    /*
-     * Read and write TGA files support ends here.
-     *
-     ******************************************************************/
+        /*
+         * Read and write TGA files support ends here.
+         *
+         ******************************************************************/
     }
 
     /**
@@ -5044,8 +5014,7 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
                             jtb_webcam.setSelected(false);
                             webcam = webcams.get(i);
                             Dimension[] webcamViewSizes = webcam.getViewSizes();
-                            for (int j = 0; j < webcam.getViewSizes().length; j++ )
-                            {
+                            for (int j = 0; j < webcam.getViewSizes().length; j++) {
                                 System.out.println("webcam " + i + "  resolutions: " + webcamViewSizes[j]);
                             }
                             System.out.println("setting the highest webcam " + i + " resolution: " + webcamViewSizes[webcam.getViewSizes().length - 1]);
@@ -5055,8 +5024,7 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
                         } else {
                             webcam = webcams.get(i);
                             Dimension[] webcamViewSizes = webcam.getViewSizes();
-                            for (int j = 0; j < webcam.getViewSizes().length; j++ )
-                            {
+                            for (int j = 0; j < webcam.getViewSizes().length; j++) {
                                 System.out.println("webcam " + i + "  resolutions: " + webcamViewSizes[j]);
                             }
                             System.out.println("setting the highest webcam " + i + " resolution: " + webcamViewSizes[webcam.getViewSizes().length - 1]);
@@ -5327,6 +5295,3 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
 
     }
 }
-
-
-

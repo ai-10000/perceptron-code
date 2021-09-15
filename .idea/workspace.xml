@@ -6,29 +6,84 @@
     </artifacts-to-build>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="aebcbe38-67a8-4ead-af36-b534fac88ead" name="Default" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/runConfigurations.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/commons-codec-1.9.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/commons-lang-2.6-sources.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/commons-logging-1.1.1-sources.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/commons-logging-1.2.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/dx-1.7-sources.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/httpclient-4.5.3.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/httpcore-4.4.6.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/httpmime-4.5.3.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/webcam-capture-0.3.12.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lib/webcam-capture-driver-ipcam-0.3.12.jar" afterDir="false" />
+    <list default="true" id="aebcbe38-67a8-4ead-af36-b534fac88ead" name="Default" comment="v1.6">
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/ant.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ant.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_nativelibs4java_bridj_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_nativelibs4java_bridj_Latest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/javax_media_jmf_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/javax_media_jmf_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Perceptron 3/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Perceptron 3/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Perceptron 3/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Perceptron 3/Perceptron 3.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMDecoder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMDecoder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMOutputStream.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMOutputStream.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMPlayer$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/anim/ANIMPlayer$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/avi/AVIOutputStream.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/avi/AVIOutputStream.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/avi/AVIOutputStreamOLD.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/avi/AVIOutputStreamOLD.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/eightsvx/EightSVXDecoder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/eightsvx/EightSVXDecoder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/exif/EXIFReader$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/exif/EXIFReader$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/exif/EXIFReader.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/exif/EXIFReader.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/gui/JTimelineEditor$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/gui/JTimelineEditor$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/iff/AnimMerger.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/iff/AnimMerger.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/iff/IFFOutputStream.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/iff/IFFOutputStream.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/iff/MutableIFFChunk.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/iff/MutableIFFChunk.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/ilbm/ILBMDecoder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/ilbm/ILBMDecoder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/ilbm/ILBMEncoder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/ilbm/ILBMEncoder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/image/BitmapCodec.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/image/BitmapCodec.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/image/BitmapImageFactory.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/image/BitmapImageFactory.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/imgseq/FileMultiplexer.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/imgseq/FileMultiplexer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/imgseq/ImageSequenceWriter.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/imgseq/ImageSequenceWriter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/io/ImageOutputStreamAdapter.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/io/ImageOutputStreamAdapter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/jpeg/JFIFOutputStream.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/jpeg/JFIFOutputStream.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/pbm/PBMDecoder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/pbm/PBMDecoder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/pbm/PBMPlayer.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/pbm/PBMPlayer.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/quicktime/QuickTimeOutputStream.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/quicktime/QuickTimeOutputStream.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/riff/RIFFParser.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/riff/RIFFParser.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/seq/SEQPlayer$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/seq/SEQPlayer$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/test/CodecTesterMain.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/org/monte/media/test/CodecTesterMain.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$10.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$10.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$11.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$11.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$12.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$12.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$13.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$13.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$14.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$14.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$15.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$15.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$16.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$16.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$17.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$17.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$18.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$18.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$19.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$19.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$20.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$20.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$21.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$21.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$22.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$22.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$23.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$23.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$24.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$24.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$25.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$25.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$26.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$26.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$27.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$27.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$28.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$28.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$29.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$29.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$3.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$3.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$30.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$30.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$31.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$31.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$32.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$32.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$33.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$33.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$4.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$4.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$5.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$5.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$6.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$6.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$7.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$7.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$8.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$8.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$9.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window$9.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$Settings_Window.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$extNameFilter.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$extNameFilter.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$shortName.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$shortName.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$tga.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron$tga.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/Perceptron.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$EraseBorder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$EraseBorder.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$FormListener.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$FormListener.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$Handler.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$Handler.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$JContentPane.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber$JContentPane.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Perceptron/perceptron/ScreenGrabber.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/perceptron.jar" beforeDir="false" afterPath="$PROJECT_DIR$/perceptron.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resource/Settings.txt" beforeDir="false" afterPath="$PROJECT_DIR$/resource/Settings.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resource/cameras.xml" beforeDir="false" afterPath="$PROJECT_DIR$/resource/cameras.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/perceptron/Perceptron.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/perceptron/Perceptron.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/perceptron/ScreenGrabber.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/perceptron/ScreenGrabber.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -322,6 +377,8 @@
     <property name="OverrideImplement.overriding.sorted" value="false" />
     <property name="Repository.Attach.JavaDocs" value="false" />
     <property name="Repository.Attach.Sources" value="true" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="SearchEverywhereHistory" value="//&#10;myprefs" />
     <property name="WebServerToolWindowFactoryState" value="false" />

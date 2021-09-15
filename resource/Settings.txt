@@ -5,11 +5,11 @@
 * Perceptron reads this file at startup to set the values of key program parameters.
 
 * The location and name of this file should be Perceptron\resource\Settings.txt.
-* We recommend that you do not remove any files from the \resource\ folder in order 
+* We recommend that you do not remove any files from the \resource\ folder in order
 * to secure the operation of Perceptron.
 
-* Comments begin with "*". To specify a variable value, follow the format: 
-* variable name + " " + value. 
+* Comments begin with "*". To specify a variable value, follow the format:
+* variable name + " " + value.
 
 * Windows denotes paths to files by separating subfolder names with \. Linux uses /
 * between the subfolder names. In this file, we used the Windows notation for paths.
@@ -24,15 +24,15 @@
 * SCREEN SETTINGS
 
 
-* The size of Perceptron's canvas in pixels. Perceptron runs in full screen mode in 
-* the same resolution for which your desktop is currently configured. However, it 
-* utilizes only a small central portion due to speed issues. Possible values are 
+* The size of Perceptron's canvas in pixels. Perceptron runs in full screen mode in
+* the same resolution for which your desktop is currently configured. However, it
+* utilizes only a small central portion due to speed issues. Possible values are
 * integer numbers greater than 0 and smaller than your current screen resolution.
 * Warning. The help screen will not fit the canvas smaller than 580 x 580 in its
-* entirety. 
+* entirety.
 *
 * The square canvas allows 1:1 proportion of geometric figures displayed on the
-* screen. Other proportions skew the images proportionately. In a video feedback 
+* screen. Other proportions skew the images proportionately. In a video feedback
 * setup, this is believed to be natural behavior. For example, a circle will remain
 * a circle on a square canvas. Typical values are from 600 to 1000.
 
@@ -48,10 +48,12 @@ screen_height 600
 
 
 * If you experience problems when starting Perceptron in Linux, disable the webcam
-* support. Options are true, false.
+* support. Options are true, false. The IP camera support uses a defined list of
+* online internet cameras in resource/cameras.xml. The lack of IP cameras can cause
+* bugs unless you enter valid camera addresses in resource/cameras.xml.
 
 webcam_support true
-
+ip_cam_switch false
 
 *************************************************************************************
 
@@ -105,10 +107,10 @@ convolution_degree 2
 * PRESETS FOLDER
 
 
-* Perceptron loads all the presets from the folder Perceptron\resource\presets at 
-* startup. The first one on the list according to its name (such as a.state) is the 
-* default one. It is necessary to have at least one preset in the presets folder in 
-* order to run Perceptron. You can comment out this setting or you must otherwise 
+* Perceptron loads all the presets from the folder Perceptron\resource\presets at
+* startup. The first one on the list according to its name (such as a.state) is the
+* default one. It is necessary to have at least one preset in the presets folder in
+* order to run Perceptron. You can comment out this setting or you must otherwise
 * assure that it is accurate. Perceptron continues to read image(s) denoted in each
 * individual preset from the location specified in each preset separately.
 
@@ -128,7 +130,7 @@ preset_folder <resource\presets>
 *
 * Other images are denoted in presets, Perceptron\resource\presets\*.state files.
 * Those particular images should be preserved, so that presets can be used properly.
-* You can comment out this setting or you must otherwise assure that it is accurate. 
+* You can comment out this setting or you must otherwise assure that it is accurate.
 
 
 image_folder <resource\images>
@@ -143,9 +145,9 @@ image_folder <resource\images>
 
 * When you later open a saved preset file, the denoted image file must be located on
 * your computer at the location specified in the preset file. If you give the preset
-* file to another person, you must include the image file if it was used in your 
+* file to another person, you must include the image file if it was used in your
 * artwork. Optimally, store the images that you plan to use in any folder within
-* the Perceptron folder. That way, path to image file will be relative to Perceptron 
+* the Perceptron folder. That way, path to image file will be relative to Perceptron
 * and usable on different operating systems.
 
 
@@ -216,7 +218,7 @@ min_tree_depth 3
 *************************************************************************************
 
 
-* EQUATION DEFINITIONS 
+* EQUATION DEFINITIONS
 
 
 * Maps or in other words, functions f(z) that produce Julia fractals. Expressions in
@@ -294,7 +296,7 @@ system_based_preferences false
 
 * AUDIO INPUT
 
-* Turn Perceptron into a sound visualizer (EXPERIMENTAL!) 
+* Turn Perceptron into a sound visualizer (EXPERIMENTAL!)
 * Disabled.
 
 
