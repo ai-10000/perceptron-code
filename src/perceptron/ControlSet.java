@@ -20,13 +20,13 @@ import static java.awt.event.KeyEvent.*;
  *
  * @author Michael Everett Rule (mrule7404@gmail.com)
  * @author Predrag Bokšić (junkerade@gmail.com)
- *         <p/>
- *         Perceptron is a video feedback engine with a variety of extraordinary graphical effects.
- *         It evolves colored geometric patterns and visual images into the realm of infinite details
- *         and deepens the thought. </p>
- *         <p/>
- *         <p> Please visit the project Perceptron home page...</p>
- *         <p><a href="http://perceptron.sourceforge.net/">perceptron.sourceforge.net</a></p>
+ * <p/>
+ * Perceptron is a video feedback engine with a variety of extraordinary graphical effects.
+ * It evolves colored geometric patterns and visual images into the realm of infinite details
+ * and deepens the thought. </p>
+ * <p/>
+ * <p> Please visit the project Perceptron home page...</p>
+ * <p><a href="http://perceptron.sourceforge.net/">perceptron.sourceforge.net</a></p>
  */
 
 

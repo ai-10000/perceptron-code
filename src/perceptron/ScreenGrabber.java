@@ -2,7 +2,7 @@ package perceptron;
 
 /**
  * Modified from MonteMedia package, part of ScreenRecorder application, JRecordingAreaFrame made by...
- *
+ * <p>
  * Copyright (c) 2011 Werner Randelshofer, Goldau, Switzerland. All rights reserved. You may not use, copy or modify
  * this file, except in compliance with the license agreement you entered into with Werner Randelshofer. For details
  * see accompanying license terms. Use of the Monte Media Library is free for all uses (non-commercial, commercial and
@@ -14,7 +14,9 @@ package perceptron;
 
 import com.sun.awt.AWTUtilities;
 import org.apache.commons.configuration.ConfigurationException;
+
 import static java.awt.GraphicsDevice.WindowTranslucency.*;
+
 import javax.swing.*;
 import javax.swing.border.Border;
 import java.awt.*;
@@ -49,9 +51,9 @@ public class ScreenGrabber extends javax.swing.JFrame {
         GraphicsEnvironment ge = GraphicsEnvironment.getLocalGraphicsEnvironment();
         GraphicsDevice gd = ge.getDefaultScreenDevice();
 
-        boolean isUniformTranslucencySupported  = gd.isWindowTranslucencySupported(TRANSLUCENT);
+        boolean isUniformTranslucencySupported = gd.isWindowTranslucencySupported(TRANSLUCENT);
         boolean isPerPixelTranslucencySupported = gd.isWindowTranslucencySupported(PERPIXEL_TRANSLUCENT);
-        boolean isShapedWindowSupported         = gd.isWindowTranslucencySupported(PERPIXEL_TRANSPARENT);
+        boolean isShapedWindowSupported = gd.isWindowTranslucencySupported(PERPIXEL_TRANSPARENT);
         boolean isTranslucent = true;
 
         System.out.println("isUniformTranslucencySupported = " + isUniformTranslucencySupported);
@@ -63,7 +65,6 @@ public class ScreenGrabber extends javax.swing.JFrame {
         return isTranslucent;
 
     }
-
 
 
     /**

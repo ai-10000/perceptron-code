@@ -710,8 +710,7 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
                                             !var.equals("min_tree_depth") &&
                                             !var.equals("max_tree_depth") &&
                                             !var.equals("webcam_support") &&
-                                            !var.equals("ip_cam_switch"))
-                                    {
+                                            !var.equals("ip_cam_switch")) {
                                         System.err.println("Settings.txt is trying load forbidden variable: " + var);
                                         System.err.println("Check settings.");
                                         Main.exit();
