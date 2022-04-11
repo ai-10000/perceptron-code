@@ -409,19 +409,6 @@ public final class Perceptron extends JFrame implements ComponentListener, ItemL
     }
     ////////////////////////////////////////////////////////////////
 
-
-    static GraphicsDevice graphics_device() {
-        //GraphicsDevice gtest[] = GraphicsEnvironment.getLocalGraphicsEnvironment().getScreenDevices();  // TODO add screen chooser
-        //int number_of_graphics_devices = gtest.length;
-        return GraphicsEnvironment.getLocalGraphicsEnvironment().getDefaultScreenDevice();
-    }
-
-
-    static GraphicsConfiguration getDeviceGraphicsConfig() {
-        return ((graphics_device().getDefaultConfiguration()));
-    }
-
-
     /**
      * Store window preferences.
      */

@@ -1,6 +1,6 @@
 <component name="libraryTable">
-  <library name="commons-configuration:commons-configuration:1.10" type="repository">
-    <properties maven-id="commons-configuration:commons-configuration:1.10" />
+  <library name="commons-configuration:commons-configuration:Release" type="repository">
+    <properties maven-id="commons-configuration:commons-configuration:RELEASE" />
     <CLASSES>
       <root url="jar://$PROJECT_DIR$/lib/commons-configuration-1.10.jar!/" />
       <root url="jar://$PROJECT_DIR$/lib/commons-lang-2.6.jar!/" />

@@ -7,6 +7,10 @@
       <root url="jar://$PROJECT_DIR$/lib/slf4j-api-1.7.2.jar!/" />
     </CLASSES>
     <JAVADOC />
-    <SOURCES />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/lib/webcam-capture-0.3.12-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/bridj-0.7.0-sources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/lib/slf4j-api-1.7.2-sources.jar!/" />
+    </SOURCES>
   </library>
 </component>

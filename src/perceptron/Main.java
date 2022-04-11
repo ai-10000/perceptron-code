@@ -32,9 +32,39 @@ final class Main extends JFrame implements Runnable {
      */
     final static int cpu_num = Runtime.getRuntime().availableProcessors();
     final static ExecutorService executor = Executors.newWorkStealingPool();
-    final static GraphicsEnvironment ge = GraphicsEnvironment.getLocalGraphicsEnvironment();
-    final static GraphicsDevice gd = ge.getDefaultScreenDevice();
-    final static GraphicsConfiguration gc = gd.getDefaultConfiguration();
+
+    static GraphicsEnvironment ge = GraphicsEnvironment.getLocalGraphicsEnvironment();
+    static GraphicsDevice gd = ge.getDefaultScreenDevice();
+    static GraphicsConfiguration gc = gd.getDefaultConfiguration();
+
+    static {
+        GraphicsDevice[] gtest = GraphicsEnvironment.getLocalGraphicsEnvironment().getScreenDevices();
+        int number_of_graphics_devices = gtest.length;
+        System.out.println("number_of_graphics_devices = " + number_of_graphics_devices);
+        int index = 0;
+        for (GraphicsDevice gd : gtest) {
+            System.out.println("GraphicsDevice: " + gd.getIDstring() + " gtest[" + index + "] = " + gd);
+            index++;
+        }
+        try {
+            gd = gtest[0].getDefaultConfiguration().getDevice();
+            gc = gd.getDefaultConfiguration();
+        } catch (Exception e) {
+            e.printStackTrace();
+            gd = GraphicsEnvironment.getLocalGraphicsEnvironment().getDefaultScreenDevice();
+            gc = gd.getDefaultConfiguration();
+        }
+
+        // ask the user to input the device number
+        int device_number = Integer.parseInt(JOptionPane.showInputDialog("Enter the device number: "));
+        gd = gtest[device_number].getDefaultConfiguration().getDevice();
+        gc = gd.getDefaultConfiguration();
+        System.out.println("gd = " + gd);
+        System.out.println("gc = " + gc);
+
+
+    }
+
     static Perceptron perceptron;
     long memory = Runtime.getRuntime().freeMemory();
 

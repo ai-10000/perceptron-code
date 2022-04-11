@@ -6,7 +6,46 @@
     </artifacts-to-build>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="aebcbe38-67a8-4ead-af36-b534fac88ead" name="Default" comment="v1.6.2" />
+    <list default="true" id="aebcbe38-67a8-4ead-af36-b534fac88ead" name="Default" comment="v1.6">
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/sun_media_jai_codec.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/commons-codec-1.9-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/commons-logging-1.2-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/httpclient-4.5.3-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/httpcore-4.4.6-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/httpmime-4.5.3-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/slf4j-api-1.7.2-sources.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/webcam-capture-driver-ipcam-0.3.12-sources.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/artifacts/perceptron_jar.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/artifacts/perceptron_jar.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/com_github_sarxos_webcam_capture_driver_ipcam_Latest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/com_springsource_javax_media_jai_codec_1_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/commons_configuration_commons_configuration_1_10.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/commons_configuration_commons_configuration_Release.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/lib.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/runConfigurations.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Perceptron.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Perceptron.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/android-2.3.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/com.springsource.javax.media.jai.codec-1.1.3.jar" beforeDir="false" afterPath="$PROJECT_DIR$/lib/jai-codec-1.1.3.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/com.springsource.javax.media.jai.core-1.1.3.jar" beforeDir="false" afterPath="$PROJECT_DIR$/lib/jai-core-1.1.3.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/commons-codec-1.6.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/httpclient-4.2.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/httpcore-4.2.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/httpmime-4.2.3.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/logback-classic-1.0.9.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/logback-core-1.0.9.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/org.osgi.core-4.3.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/servlet-api-2.4.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/webcam-capture-0.3.11-sources.jar" beforeDir="false" afterPath="$PROJECT_DIR$/lib/webcam-capture-0.3.12-sources.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/webcam-capture-0.3.11.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/webcam-capture-driver-ipcam-0.3.11-sources.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/webcam-capture-driver-ipcam-0.3.11.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/xml-apis-1.0.b2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/perceptron.jar" beforeDir="false" afterPath="$PROJECT_DIR$/perceptron.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/perceptron/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/perceptron/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/perceptron/Perceptron.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/perceptron/Perceptron.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -16,6 +55,9 @@
     <leftPanel url="file://$PROJECT_DIR$/resource" />
     <rightPanel url="file://$PROJECT_DIR$/src/perceptron/thumbs" />
     <splitter proportion="0.43781096" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
   </component>
   <component name="CoverageDataManager">
     <SUITE FILE_PATH="coverage/Perceptron$.coverage" NAME=" Coverage Results" MODIFIED="1426125870938" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
@@ -65,11 +107,6 @@
     <line_breakpoints default_suspend_policy="SuspendAll" default_condition_enabled="true" converted="true" />
     <breakpoint_rules converted="true" />
   </component>
-  <component name="FavoritesManager">
-    <favorites_list name="Perceptron">
-      <favorite_root url="file://$PROJECT_DIR$/src/BridJLib.java" type="psiFile" klass="com.intellij.ide.projectView.impl.nodes.PsiFileNode" />
-    </favorites_list>
-  </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
@@ -101,6 +138,14 @@
     <option name="myDateState">
       <MyDateState />
     </option>
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
   </component>
   <component name="GradleLocalSettings">
     <option name="externalProjectsViewState">
@@ -156,6 +201,9 @@
   <component name="JsGulpfileManager">
     <detection-done>true</detection-done>
     <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
   </component>
   <component name="MavenProjectNavigator">
     <treeState>
@@ -309,11 +357,12 @@
     <property name="findjar.last.used.dir" value="$PROJECT_DIR$/lib" />
     <property name="last.edited.regexp" value="" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="nodejs_package_manager_path" value="npm" />
     <property name="options.lastSelected" value="editor.preferences.import" />
     <property name="options.searchVisible" value="true" />
     <property name="options.splitter.details.proportions" value="0.2" />
     <property name="options.splitter.main.proportions" value="0.3" />
-    <property name="project.structure.last.edited" value="Project" />
+    <property name="project.structure.last.edited" value="Libraries" />
     <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.3904762" />
     <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
@@ -331,7 +380,7 @@
       <recent name="$PROJECT_DIR$/resource" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.perceptron">
+  <component name="RunManager">
     <configuration default="true" type="AndroidRunConfigurationType" factoryName="Android Application">
       <module name="" />
       <option name="DEPLOY" value="true" />
@@ -397,77 +446,17 @@
       <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
     </configuration>
-    <configuration default="true" type="BatchConfigurationType" factoryName="Batch">
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs />
-      <module name="" />
-      <option name="SCRIPT_NAME" value="" />
-      <option name="PARAMETERS" value="" />
-      <method />
-    </configuration>
     <configuration name="&lt;template&gt;" type="WebApp" default="true" selected="false">
       <Host>localhost</Host>
       <Port>5050</Port>
     </configuration>
-    <configuration name="BridJLib" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="BridJLib" />
-      <module name="Perceptron" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="JavaCLTutorial1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="..JavaCLTutorial1" />
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
       <module name="Perceptron" />
       <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="$.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="MandelbrotDemo (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.mandelbrot.MandelbrotDemo" />
-      <module name="Perceptron" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.mandelbrot.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="SobelFilterDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.sobelfilter.SobelFilterDemo" />
-      <module name="Perceptron" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.sobelfilter.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="VectorAdd" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.nativelibs4java.opencl.demos.vectoradd.VectorAdd" />
-      <module name="Perceptron" />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.nativelibs4java.opencl.demos.vectoradd.*" />
+          <option name="PATTERN" value="perceptron.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -478,23 +467,6 @@
     <configuration default="true" type="Application" factoryName="Application">
       <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
       <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="perceptron" type="Application" factoryName="Application">
-      <option name="MAIN_CLASS_NAME" value="perceptron.Main" />
-      <module name="Perceptron" />
-      <option name="VM_PARAMETERS" value="-d64 -server " />
-      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
-      <RunnerSettings RunnerId="Debug">
-        <option name="DEBUG_PORT" value="" />
-        <option name="TRANSPORT" value="0" />
-        <option name="LOCAL" value="true" />
-      </RunnerSettings>
-      <RunnerSettings RunnerId="Run" />
-      <ConfigurationWrapper RunnerId="Debug" />
-      <ConfigurationWrapper RunnerId="Run" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -540,21 +512,9 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <list>
-      <item itemvalue="Application.perceptron" />
-      <item itemvalue="Application.MandelbrotDemo (1)" />
-      <item itemvalue="Application.VectorAdd" />
-      <item itemvalue="Application.JavaCLTutorial1" />
-      <item itemvalue="Application.BridJLib" />
-      <item itemvalue="Application.SobelFilterDemo" />
-    </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.SobelFilterDemo" />
-        <item itemvalue="Application.BridJLib" />
-        <item itemvalue="Application.JavaCLTutorial1" />
-        <item itemvalue="Application.VectorAdd" />
-        <item itemvalue="Application.MandelbrotDemo (1)" />
+        <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>
   </component>
@@ -587,6 +547,30 @@
       <workItem from="1409338544693" duration="447000" />
       <workItem from="1501211191756" duration="21000" />
       <workItem from="1501211233641" duration="608000" />
+      <workItem from="1649635345856" duration="468000" />
+      <workItem from="1649635852064" duration="701000" />
+      <workItem from="1649714889575" duration="3384000" />
+    </task>
+    <task id="LOCAL-00022" summary="version 1.4 for windows and linux&#10;">
+      <created>1391809762540</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1391809762540</updated>
+    </task>
+    <task id="LOCAL-00023" summary="version 1.4 for windows and linux&#10;">
+      <created>1392082971680</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1392082971680</updated>
+    </task>
+    <task id="LOCAL-00024" summary="version 1.4 for windows and linux&#10;">
+      <created>1392084013175</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1392084013175</updated>
     </task>
     <task id="LOCAL-00025" summary="version 1.4 for windows and linux&#10;">
       <created>1392317203917</created>
@@ -910,28 +894,7 @@
       <option name="project" value="LOCAL" />
       <updated>1446691605902</updated>
     </task>
-    <task id="LOCAL-00071" summary="v1.6.2">
-      <created>1631750032808</created>
-      <option name="number" value="00071" />
-      <option name="presentableId" value="LOCAL-00071" />
-      <option name="project" value="LOCAL" />
-      <updated>1631750032808</updated>
-    </task>
-    <task id="LOCAL-00072" summary="v1.6.2">
-      <created>1631750204651</created>
-      <option name="number" value="00072" />
-      <option name="presentableId" value="LOCAL-00072" />
-      <option name="project" value="LOCAL" />
-      <updated>1631750204651</updated>
-    </task>
-    <task id="LOCAL-00073" summary="v1.6.2">
-      <created>1631751207161</created>
-      <option name="number" value="00073" />
-      <option name="presentableId" value="LOCAL-00073" />
-      <option name="project" value="LOCAL" />
-      <updated>1631751207161</updated>
-    </task>
-    <option name="localTasksCounter" value="74" />
+    <option name="localTasksCounter" value="71" />
     <servers />
   </component>
   <component name="TimeTrackingManager">
@@ -989,7 +952,7 @@
     </layout>
   </component>
   <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="1" />
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -1013,6 +976,7 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
+    <MESSAGE value="10000 updates for 10000 goats" />
     <MESSAGE value="parser is amazing. i love this parser. &#10;i love the whole world." />
     <MESSAGE value="speed ups" />
     <MESSAGE value="speed upsss" />
@@ -1037,8 +1001,7 @@
     <MESSAGE value="webcam upgrade, Monte recorder included, for version 1.5" />
     <MESSAGE value="v1.5.x development version, stable with openCL tests" />
     <MESSAGE value="v1.6" />
-    <MESSAGE value="v1.6.2" />
-    <option name="LAST_COMMIT_MESSAGE" value="v1.6.2" />
+    <option name="LAST_COMMIT_MESSAGE" value="v1.6" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <PATH>
