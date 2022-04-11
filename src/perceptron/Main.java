@@ -47,12 +47,10 @@ final class Main extends JFrame implements Runnable {
             index++;
         }
         try {
-            gd = gtest[0].getDefaultConfiguration().getDevice();
+            gd = GraphicsEnvironment.getLocalGraphicsEnvironment().getDefaultScreenDevice();
             gc = gd.getDefaultConfiguration();
         } catch (Exception e) {
             e.printStackTrace();
-            gd = GraphicsEnvironment.getLocalGraphicsEnvironment().getDefaultScreenDevice();
-            gc = gd.getDefaultConfiguration();
         }
 
         // ask the user to input the device number
@@ -61,8 +59,6 @@ final class Main extends JFrame implements Runnable {
         gc = gd.getDefaultConfiguration();
         System.out.println("gd = " + gd);
         System.out.println("gc = " + gc);
-
-
     }
 
     static Perceptron perceptron;
