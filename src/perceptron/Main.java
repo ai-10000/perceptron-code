@@ -36,8 +36,27 @@ final class Main extends JFrame implements Runnable {
     static GraphicsEnvironment ge = GraphicsEnvironment.getLocalGraphicsEnvironment();
     static GraphicsDevice gd = ge.getDefaultScreenDevice();
     static GraphicsConfiguration gc = gd.getDefaultConfiguration();
+    static int graphics_device_number = 0;
 
-    static {
+    static Perceptron perceptron;
+    long memory = Runtime.getRuntime().freeMemory();
+
+
+    public static void main(String[] args) {
+
+        Thread.currentThread().setName("Perceptron : initial thread");
+
+        /*
+        String java_version = System.getProperty("java.version");
+        if (!java_version.contains("1.8"))
+        {
+            System.err.println("Java version = " + java_version);
+            System.err.println("Perceptron requires Java SE version 8.");
+            //System.exit(1);
+        }
+        */
+
+        /** Select the graphics device number using a prompt. */
         GraphicsDevice[] gtest = GraphicsEnvironment.getLocalGraphicsEnvironment().getScreenDevices();
         int number_of_graphics_devices = gtest.length;
         System.out.println("number_of_graphics_devices = " + number_of_graphics_devices);
@@ -53,35 +72,17 @@ final class Main extends JFrame implements Runnable {
             e.printStackTrace();
         }
 
-        // ask the user to input the device number
-        int device_number = Integer.parseInt(JOptionPane.showInputDialog("Enter the device number: "));
-        gd = gtest[device_number].getDefaultConfiguration().getDevice();
+        if (args.length == 1) {
+            // try to parse the graphics device number
+                graphics_device_number = Integer.parseInt(args[0]);
+        } else {
+                // ask the user to input the device number
+                graphics_device_number = Integer.parseInt(JOptionPane.showInputDialog("Enter the device number: "));
+        }
+        gd = gtest[graphics_device_number].getDefaultConfiguration().getDevice();
         gc = gd.getDefaultConfiguration();
         System.out.println("gd = " + gd);
         System.out.println("gc = " + gc);
-    }
-
-    static Perceptron perceptron;
-    long memory = Runtime.getRuntime().freeMemory();
-
-
-    public static void main(String[] args) {
-
-        Thread.currentThread().setName("Perceptron : initial thread");
-
-        String java_version = System.getProperty("java.version");
-        if (!java_version.contains("1.8"))
-        {
-            System.err.println("Java version = " + java_version);
-            System.err.println("Perceptron requires Java SE version 8.");
-            System.exit(1);
-        }
-
-        /** Do not accept any arguments. */
-        if (args.length > 0) {
-            System.out.println("Consider running without any arguments after the Program Name.");
-            return;
-        }
 
         /** Welcome message */
         System.out.println("Welcome to Perceptron...");
@@ -97,7 +98,7 @@ final class Main extends JFrame implements Runnable {
      */
     Main() {
 
-        super(gc);  // we give some memory to god
+        super(gc);
 
         System.out.println("number of CPU's available at startup: " + cpu_num);
         System.out.println("free memory: " + memory);
